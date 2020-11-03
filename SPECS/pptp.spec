@@ -1,6 +1,6 @@
 Name:		pptp
 Version:	1.10.0
-Release:	3%{?dist}
+Release:	4%{?dist}
 Summary:	Point-to-Point Tunneling Protocol (PPTP) Client
 Group:		Applications/Internet
 License:	GPLv2+
@@ -65,6 +65,10 @@ rm -rf %{buildroot}
 %{_mandir}/man8/pptpsetup.8*
 
 %changelog
+* Wed May  6 2020 Jaroslav Škarvada <jskarvad@redhat.com> - 1.10.0-4
+- Changed run directory location from /var/run to /run
+  Resolves: rhbz#1805972
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.10.0-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
